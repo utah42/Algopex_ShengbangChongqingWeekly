@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>重庆盛邦工厂生产周报目录</title>
+<style>
+:root { --brand:#0a3d5c; --muted:#5b6c7d; --line:#c5d2de; --bg:#e8eef4; --surface:#f7fafc; }
+body { font-family: "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; margin:0;
+  background: linear-gradient(180deg,#d5e3ef,var(--bg)); color:#102033; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 1.5rem 1rem 2.5rem; }
+h1 { color: var(--brand); font-size: 1.6rem; margin: .3rem 0 .5rem; }
+.lede { color: var(--muted); font-size: .92rem; margin-bottom: 1.2rem; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 1rem; }
+table { width: 100%; border-collapse: collapse; font-size: .88rem; table-layout: fixed; }
+th, td { padding: .5rem .45rem; border-bottom: 1px solid var(--line); text-align: center; vertical-align: middle; }
+th { color: var(--muted); font-size: .72rem; text-transform: uppercase; background: #edf2f7; }
+th.num, td.num { text-align: center; font-variant-numeric: tabular-nums; }
+tbody tr:nth-child(odd) { background: #ffffff; }
+tbody tr:nth-child(even) { background: #eef4f9; }
+tbody tr.week-row { cursor: pointer; }
+tbody tr.week-row:hover { background: #e2edf6; }
+tbody tr.week-row td:first-child { color: var(--brand); font-weight: 600; }
+tbody tr.project-start td { color: #b42318; font-weight: 600; }
+tbody tr.project-start td:first-child { color: #b42318; }
+col.c-week { width: 22%; }
+col.c-date { width: 24%; }
+col.c-num { width: 10.8%; }
+a { color: var(--brand); font-weight: 600; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.foot { margin-top: 1rem; font-size: .75rem; color: var(--muted); }
+tr.week-row { position:relative; cursor:pointer; }
+tr.week-row td:first-child a.week-link { color:inherit; text-decoration:none; font-weight:700; }
+tr.week-row td:first-child a.week-link::after { content:""; position:absolute; inset:0; z-index:2; }
+tr.week-row:hover { background:#e4f0f8; }
+tr.week-row:focus-within { outline:2px solid #0a3d5c; outline-offset:-2px; }
+tr.start-week-row { background:#e8f6ef; box-shadow:inset 4px 0 #169b70; }
+tr.start-week-row:hover { background:#d6f0e3; }
+.start-week-badge {display:inline-block; margin-left:9px; padding:3px 9px; border-radius:12px; background:#087c5b; color:white; font-size:12px; font-weight:700; vertical-align:middle; white-space:nowrap;}
+</style>
+<style>
+/* W49: official project kickoff week */
+tr.project-start td, tr.project-start td:first-child, tr.project-start td:first-child a.week-link {color:#b42318!important;font-weight:700;}
+tr.project-start {background:#fff1f0!important;box-shadow:inset 4px 0 #b42318;}
+tr.project-start:hover {background:#ffe3e0!important;}
+.project-start-badge {display:inline-block;padding:2px 6px;margin-left:5px;border-radius:4px;background:#b42318;color:white!important;font-size:.69rem;white-space:nowrap;}
+</style></head>
+<body>
+<div class="wrap">
+<h1>重庆盛邦工厂生产周报目录（2026-11-16 ~ 2026-12-13）</h1>
+<p class="lede">按 Algopex Dashboard 与 Production Markers 数据生成；单机 FC24AU6923；OOE / TEEP 不纳入。</p>
+<div class="panel">
+<table>
+<colgroup>
+<col class="c-week"/>
+<col class="c-date"/>
+<col class="c-num"/><col class="c-num"/><col class="c-num"/><col class="c-num"/><col class="c-num"/>
+</colgroup>
+<thead>
+<tr>
+<th>周</th><th>日期</th>
+<th class="num">机台 (台)</th>
+<th class="num">有产天 (天)</th>
+<th class="num">稼动率 (%)</th>
+<th class="num">速度 (m/min)</th>
+<th class="num">产量 (m)</th>
+</tr>
+</thead>
+<tbody><tr class="week-row"><td><a class="week-link" href="Shengbang_Weekly_2026W47.html">2026-W47</a></td><td>2026-11-16 ~ 2026-11-22</td><td class="num">1</td><td class="num">7</td><td class="num">81.8%</td><td class="num">2.47</td><td class="num">677.8</td></tr><tr class="week-row"><td><a class="week-link" href="Shengbang_Weekly_2026W48.html">2026-W48</a></td><td>2026-11-23 ~ 2026-11-29</td><td class="num">1</td><td class="num">7</td><td class="num">79.2%</td><td class="num">2.52</td><td class="num">562.8</td></tr><tr class="week-row"><td><a class="week-link" href="Shengbang_Weekly_2026W49.html">2026-W49</a></td><td>2026-11-30 ~ 2026-12-06</td><td class="num">1</td><td class="num">7</td><td class="num">81.6%</td><td class="num">2.52</td><td class="num">581.9</td></tr><tr class="week-row"><td><a class="week-link" href="Shengbang_Weekly_2026W50.html">2026-W50</a></td><td>2026-12-07 ~ 2026-12-13</td><td class="num">1</td><td class="num">7</td><td class="num">85.4%</td><td class="num">2.24</td><td class="num">523.5</td></tr></tbody>
+</table>
+</div>
+<p class="foot">数据源：Algopex Dashboard 2026-11-16 至 2026-12-13 日度截图 + Production_Markers 2026年11–12月；MU/速度为日均简单平均，产量为日度合计；Dashboard 与 Markers 口径差异需复核。</p>
+</div>
+</body>
+</html>
